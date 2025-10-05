@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery with Filters</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">🌸 My Travel Moments 🌸</h1>
+
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="nature">Nature</button>
+    <button class="filter-btn" data-category="people">People</button>
+    <button class="filter-btn" data-category="travel">Travel</button>
+  </div>
+
+  <div class="gallery">
+    <!-- Nature -->
+    <div class="gallery-item nature">
+      <img src="https://picsum.photos/id/1018/400/400" alt="Nature">
+    </div>
+    <div class="gallery-item nature">
+      <img src="https://picsum.photos/id/1015/400/400" alt="Nature">
+    </div>
+
+    <!-- People -->
+    <div class="gallery-item people">
+      <img src="https://picsum.photos/id/1005/400/400" alt="People">
+    </div>
+    <div class="gallery-item people">
+      <img src="https://picsum.photos/id/1027/400/400" alt="People">
+    </div>
+
+    <!-- Travel -->
+    <div class="gallery-item travel">
+      <img src="https://picsum.photos/id/1031/400/400" alt="Travel">
+    </div>
+    <div class="gallery-item travel">
+      <img src="https://picsum.photos/id/1043/400/400" alt="Travel">
+    </div>
+
+    <!-- Mixed -->
+    <div class="gallery-item nature">
+      <img src="https://picsum.photos/id/1059/400/400" alt="Nature">
+    </div>
+    <div class="gallery-item travel">
+      <img src="https://picsum.photos/id/1062/400/400" alt="Travel">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
